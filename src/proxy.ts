@@ -36,6 +36,15 @@ export async function proxy(request: NextRequest) {
     return NextResponse.redirect(url);
   }
 
+  // An already-signed-in admin landing on the login page (bookmark, back
+  // button, browser autocomplete) otherwise sees both the header's "Sign
+  // out" and the login form's "Sign in" on the same page.
+  if (isAdmin && request.nextUrl.pathname === "/admin/login") {
+    const url = request.nextUrl.clone();
+    url.pathname = "/admin";
+    return NextResponse.redirect(url);
+  }
+
   return response;
 }
 

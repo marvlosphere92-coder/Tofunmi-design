@@ -105,9 +105,9 @@ export default async function AdminDesignsPage({
           {list.map((d, i) => (
             <div
               key={d.id}
-              className="rounded-lg border border-accent-soft p-4 flex items-center justify-between gap-3"
+              className="rounded-lg border border-accent-soft p-4 flex flex-wrap items-center justify-between gap-x-3 gap-y-2"
             >
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-3 min-w-0">
                 <div className="flex flex-col">
                   <form action={moveDesign}>
                     <input type="hidden" name="designId" value={d.id} />
@@ -144,7 +144,7 @@ export default async function AdminDesignsPage({
                 ) : (
                   <div className="w-14 h-14 rounded-md bg-accent-soft flex-shrink-0" />
                 )}
-                <div>
+                <div className="min-w-0">
                   <p className="font-medium flex items-center gap-2 flex-wrap">
                     {d.reference} — {d.title}
                     {!d.active && <span className="text-xs text-accent">draft</span>}
@@ -165,17 +165,17 @@ export default async function AdminDesignsPage({
                   </p>
                 </div>
               </div>
-              <div className="flex items-center gap-4">
+              <div className="flex items-center gap-4 flex-shrink-0">
                 <Link
                   href={`/admin/designs/${d.id}/edit`}
-                  className="text-sm underline transition hover:opacity-70"
+                  className="text-sm underline transition hover:opacity-70 whitespace-nowrap"
                 >
                   Edit
                 </Link>
                 <form action={toggleDesignActive}>
                   <input type="hidden" name="designId" value={d.id} />
                   <input type="hidden" name="active" value={String(d.active)} />
-                  <SubmitButton className="text-sm underline" pendingText="…">
+                  <SubmitButton className="text-sm underline whitespace-nowrap" pendingText="…">
                     {d.active ? "Hide" : "Show"}
                   </SubmitButton>
                 </form>

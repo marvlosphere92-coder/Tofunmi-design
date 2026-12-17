@@ -103,22 +103,22 @@ export async function SiteNav() {
           <img src="/logo-mark.png" alt="" className="h-8 sm:h-9 w-auto" />
           SimplyBukky
         </Link>
-        <div className="flex items-center gap-1 sm:gap-4 text-sm">
-          <Link href="/designs" className={`${navLinkClass} flex items-center min-h-11 px-2`}>
+        <div className="flex flex-wrap items-center justify-end gap-x-1 gap-y-1 sm:gap-x-4 text-sm">
+          <Link href="/designs" className={`${navLinkClass} flex items-center min-h-11 px-2 whitespace-nowrap`}>
             Lookbook
           </Link>
           {hasReviews && (
-            <Link href="/reviews" className={`${navLinkClass} flex items-center min-h-11 px-2`}>
+            <Link href="/reviews" className={`${navLinkClass} flex items-center min-h-11 px-2 whitespace-nowrap`}>
               Reviews
             </Link>
           )}
           {isCustomer && savedCount > 0 && (
-            <Link href="/account#saved" className={`${navLinkClass} flex items-center min-h-11 px-2`}>
+            <Link href="/account#saved" className={`${navLinkClass} flex items-center min-h-11 px-2 whitespace-nowrap`}>
               Saved ({savedCount})
             </Link>
           )}
           {isCustomer && (
-            <Link href="/account/chat" className={`${navLinkClass} flex items-center gap-1.5 min-h-11 px-2`}>
+            <Link href="/account/chat" className={`${navLinkClass} flex items-center gap-1.5 min-h-11 px-2 whitespace-nowrap`}>
               Messages
               {chatUnreadCount > 0 && (
                 <span className="rounded-full bg-accent text-white text-[10px] px-1.5 py-0.5 leading-none">
@@ -127,14 +127,14 @@ export async function SiteNav() {
               )}
             </Link>
           )}
-          <Link href="/account" className={`${navLinkClass} flex items-center gap-2 min-h-11 px-2`}>
-            {isCustomer && displayName && <Avatar name={displayName} className="w-6 h-6 text-xs" />}
+          <Link href="/account" className={`${navLinkClass} flex items-center gap-2 min-h-11 px-2 whitespace-nowrap`}>
+            {isCustomer && displayName && <Avatar name={displayName} className="w-6 h-6 text-xs flex-shrink-0" />}
             {isCustomer ? "My orders" : "Sign in"}
           </Link>
           {isCustomer && (
             <form action={signOutCustomer}>
               <SubmitButton
-                className="flex items-center min-h-11 px-2 text-foreground/70 hover:text-accent transition"
+                className="flex items-center min-h-11 px-2 text-foreground/70 hover:text-accent transition whitespace-nowrap"
                 pendingText="Signing out…"
               >
                 Sign out

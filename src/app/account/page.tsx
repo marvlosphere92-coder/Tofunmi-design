@@ -72,16 +72,16 @@ export default async function AccountPage() {
     <>
       <SiteNav />
       <main className="flex-1 mx-auto max-w-2xl px-6 py-16 w-full">
-        <div className="flex items-start justify-between gap-4">
-          <div className="flex items-center gap-4">
-            <Avatar name={c?.full_name || user.email || "?"} className="w-14 h-14 text-xl" />
-            <div>
+        <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
+          <div className="flex items-center gap-4 min-w-0">
+            <Avatar name={c?.full_name || user.email || "?"} className="w-14 h-14 text-xl flex-shrink-0" />
+            <div className="min-w-0">
               <h1 className="font-serif text-2xl">Welcome back, {firstName}</h1>
-              <p className="text-sm text-foreground/70 mt-1">{user.email}</p>
+              <p className="text-sm text-foreground/70 mt-1 truncate">{user.email}</p>
             </div>
           </div>
           <form action={signOutCustomer}>
-            <SubmitButton className="text-sm underline" pendingText="Signing out…">
+            <SubmitButton className="text-sm underline whitespace-nowrap" pendingText="Signing out…">
               Sign out
             </SubmitButton>
           </form>
