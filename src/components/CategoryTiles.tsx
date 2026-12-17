@@ -16,9 +16,7 @@ export function CategoryTiles({ tiles }: { tiles: CategoryTile[] }) {
   return (
     <section className="bg-accent-soft/40 py-16">
       <div className="mx-auto max-w-6xl px-6">
-        <h2 className="text-center text-xs uppercase tracking-[0.2em] text-accent mb-6">
-          Shop by occasion
-        </h2>
+        <h2 className="font-serif text-3xl mb-8 text-center">Shop by occasion</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
           {tiles.map((t, i) => (
             <motion.div

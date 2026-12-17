@@ -88,10 +88,7 @@ export default async function Home() {
 
         {featured.length > 0 && (
           <section className="mx-auto max-w-6xl px-6 py-16">
-            <p className="text-center text-xs uppercase tracking-[0.2em] text-accent mb-2">
-              Fresh off the machine
-            </p>
-            <h2 className="font-serif text-2xl mb-8 text-center">From the lookbook</h2>
+            <h2 className="font-serif text-3xl mb-8 text-center">Fresh off the machine</h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {featured.map((d, i) => (
                 <DesignCard key={d.id} design={d} index={i} />
@@ -111,10 +108,7 @@ export default async function Home() {
         {recentReviews.length > 0 && (
           <section className="bg-gold-soft/60 py-16">
             <div className="mx-auto max-w-6xl px-6">
-              <p className="text-center text-xs uppercase tracking-[0.2em] text-accent mb-2">
-                Loved by clients
-              </p>
-              <h2 className="font-serif text-2xl mb-8 text-center">What our clients say</h2>
+              <h2 className="font-serif text-3xl mb-8 text-center">Loved by clients</h2>
               <ReviewsGrid reviews={recentReviews} />
               <FadeIn className="text-center mt-10">
                 <Link href="/reviews" className="text-sm underline transition hover:opacity-70">

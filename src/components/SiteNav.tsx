@@ -205,7 +205,7 @@ export async function SiteFooter() {
                 <MessageIcon />
               </span>
               <span>
-                <span className="block text-xs uppercase tracking-wide text-foreground/70">
+                <span className="block text-xs font-medium text-foreground/60">
                   Chat on the app
                 </span>
                 <span className="text-foreground/80">
@@ -222,7 +222,7 @@ export async function SiteFooter() {
                   <PhoneIcon />
                 </span>
                 <span>
-                  <span className="block text-xs uppercase tracking-wide text-foreground/70">
+                  <span className="block text-xs font-medium text-foreground/60">
                     Call us
                   </span>
                   <span className="text-foreground/80">{formatPhoneDisplay(phone)}</span>
@@ -240,7 +240,7 @@ export async function SiteFooter() {
                   <ChatIcon />
                 </span>
                 <span>
-                  <span className="block text-xs uppercase tracking-wide text-foreground/70">
+                  <span className="block text-xs font-medium text-foreground/60">
                     WhatsApp
                   </span>
                   <span className="text-foreground/80">{formatPhoneDisplay(phone)}</span>
@@ -256,7 +256,7 @@ export async function SiteFooter() {
                   <MailIcon />
                 </span>
                 <span>
-                  <span className="block text-xs uppercase tracking-wide text-foreground/70">
+                  <span className="block text-xs font-medium text-foreground/60">
                     Email
                   </span>
                   <span className="text-foreground/80 break-words">{email}</span>
