@@ -29,13 +29,21 @@ export function DesignCard({ design, index = 0 }: { design: Design; index?: numb
               transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
             />
           )}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-          <span className="absolute bottom-3 left-3 text-xs text-white rounded-full border border-white/70 px-3 py-1 opacity-0 translate-y-1 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
+          <div className="absolute inset-0 bg-gradient-to-t from-plum/70 via-plum/0 to-plum/0 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+          <span
+            className="absolute top-3 left-3 -rotate-3 rounded bg-background/95 text-foreground text-[11px] font-serif italic px-2 py-0.5 shadow-sm"
+            aria-hidden="true"
+          >
+            Look {String(index + 1).padStart(2, "0")}
+          </span>
+          <span className="absolute bottom-3 left-3 text-xs text-gold-rich rounded-full bg-plum/90 px-3 py-1 opacity-0 translate-y-1 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
             View details
           </span>
         </motion.div>
-        <p className="mt-2 text-sm transition group-hover:text-accent">{design.title}</p>
-        <p className="text-xs text-foreground/70">
+        <div className="mt-2 flex items-center justify-between gap-2">
+          <p className="text-sm transition group-hover:text-accent">{design.title}</p>
+        </div>
+        <p className="mt-1 inline-block rounded-full bg-gold-soft text-foreground/80 text-xs px-2.5 py-0.5">
           {design.labour_price != null
             ? `From ₦${design.labour_price.toLocaleString()}`
             : "Price on request"}
