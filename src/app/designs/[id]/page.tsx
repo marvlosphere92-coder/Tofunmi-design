@@ -171,7 +171,7 @@ export default async function DesignDetailPage({
       {related.length > 0 && (
         <section className="mx-auto max-w-5xl px-6 pb-16">
           <h2 className="font-serif text-xl mb-4">You may also like</h2>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-10">
             {related.map((d, i) => (
               <DesignCard key={d.id} design={d} index={i} />
             ))}

@@ -65,7 +65,7 @@ export default async function DesignsPage({
           ))}
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-10">
           {((designs ?? []) as Design[]).map((d, i) => (
             <DesignCard key={d.id} design={d} index={i} />
           ))}

@@ -89,7 +89,7 @@ export default async function Home() {
         {featured.length > 0 && (
           <section className="mx-auto max-w-6xl px-6 py-16">
             <h2 className="font-serif text-3xl mb-8 text-center">Fresh off the machine</h2>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-x-4 gap-y-8 md:gap-x-6">
               {featured.map((d, i) => (
                 <DesignCard key={d.id} design={d} index={i} />
               ))}
